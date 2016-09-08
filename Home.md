@@ -2,4 +2,6 @@
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-2/Documentation/RegistrationForm.GIF)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-2/Documentation/HomePage1.GIF)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-2/Documentation/HomePage2.GIF)
-
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-2/Documentation/Wireframe1.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-2/Documentation/Wireframe2.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-2/Documentation/Wireframe3.GIF)
