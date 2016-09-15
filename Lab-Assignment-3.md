@@ -1,1 +1,11 @@
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/LoginPage.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/LoginPage2.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/LoginPage3.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/Mashup1.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/Mashup2.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/Mashup3.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/Mashup4.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/WireFrame1.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/WireFrame2.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/WireFrame3.GIF)
+
