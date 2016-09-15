@@ -1,1 +1,1 @@
-![](C:\Users\Akshay\Documents\GitHub\Lab-Assignments\Assignment-3\Documentation\LoginPage.GIF)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-3/Documentation/LoginPage.GIF)
