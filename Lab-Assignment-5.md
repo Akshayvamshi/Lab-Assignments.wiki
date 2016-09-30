@@ -2,7 +2,6 @@
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/Login2.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/Home.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/KnowledgeService1.PNG)
-![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/KnowledgeService2.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/KnowledgeService3.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/KnowledgeService4.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/WebService1.PNG)
