@@ -9,3 +9,4 @@
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/KnowledgeService4.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/WebService1.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/WebService2.PNG)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-5/Documentation/TestCase.PNG)
