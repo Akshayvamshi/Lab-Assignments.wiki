@@ -1,7 +1,8 @@
-SIGN UP page:
-
-![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/Signup1.png)
-
-![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/Signup2.png)
-
-![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/Signup3.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/SignUp.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/AddImage1.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/AddImage2.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/AddImage3.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/AddImage4.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/Location1.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/Location2.png)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-6/Documentation/Location3.png)
