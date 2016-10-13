@@ -19,3 +19,4 @@
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-7/Documentation/Yslow2.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-7/Documentation/Yslow3.PNG)
 ![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-7/Documentation/Yslow4.PNG)
+![](https://github.com/Akshayvamshi/Lab-Assignments/blob/master/Assignment-7/Documentation/Yslow5.PNG)
